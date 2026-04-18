@@ -1,5 +1,4 @@
 ## Hi there 👋
-
 <!--
 **apg7080/apg7080** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +13,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+Based in Boston. Lead product designer with 15+ years across healthcare, fintech, and hardware. Runs at temperature 0.7 on weekdays, 1.2 on weekends. 
